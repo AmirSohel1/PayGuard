@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Define CSS Variables for your Dark Theme */
+
+/* Define your custom CSS Variables (The raw color values) */
+:root {
+  /* Primary Background */
+  --color-bg-primary: #1A1A2E;
+  /* Secondary Background (for cards/sections) */
+  --color-bg-secondary: #2C2C40;
+
+  /* Primary Text Color */
+  --color-text-primary: #E0E0E0;
+  /* Secondary Text Color (dimmer text) */
+  --color-text-secondary: #A0A0A0;
+
+  /* Accent Blue (for buttons/highlights) */
+  --color-accent-blue: #6B42F2;
+  /* Subtle Border Color */
+  --color-border-dark: #3A3A4A;
+
+  /* Example: Success and Error colors */
+  --color-success: #34D399;
+  --color-error: #EF4444;
+}
+
+/* Base styles for body to apply the theme globally using CSS variables */
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: 'Inter', sans-serif; /* Or your preferred font */
+}
+
+/* Use Tailwind's @theme directive to map CSS variables to utility class names */
+@theme {
+  --colors-bg-primary: var(--color-bg-primary);
+  --colors-bg-secondary: var(--color-bg-secondary);
+  --colors-text-primary: var(--color-text-primary);
+  --colors-text-secondary: var(--color-text-secondary);
+  --colors-accent-blue: var(--color-accent-blue);
+  --colors-border-dark: var(--color-border-dark);
+  --colors-success: var(--color-success);
+  --colors-error: var(--color-error);
+   --colors-success: #34D399; /* Example green */
+  --colors-error: #EF4444;   /* Example red */
+  --colors-pending: #F59E0B; /* Example amber/orange */
+
+  /* Define other theme properties here if needed */
+  --rounded-xl: 1.25rem;
+  --rounded-2xl: 1.5rem;
+
+  --shadow-custom-dark: 0 4px 10px rgba(0, 0, 0, 0.3);
+  --shadow-inner-dark: inset 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+}
